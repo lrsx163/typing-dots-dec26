@@ -1,3 +1,11 @@
+"""Two Cooling Mugs — a one-line entry about typing dots that vanish.
+
+The joke is in the timing: a full minute of dots is long enough to make
+tea for two, and the reply that never arrives leaves both mugs cooling.
+That believable personal detail is the punchline, so the line below is
+kept exactly as written and written out unchanged.
+"""
+
 import os
 
 ENTRY = (
@@ -6,13 +14,15 @@ ENTRY = (
 )
 
 
+OUTPUT_PATH = "/output/entry.txt"
+
+
 def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    path = "/output/entry.txt"
-    with open(path, "w", encoding="utf-8") as handle:
+    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
         handle.write(ENTRY)
     try:
-        os.chmod(path, 0o644)
+        os.chmod(OUTPUT_PATH, 0o644)
     except OSError:
         pass
 

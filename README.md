@@ -1,8 +1,8 @@
 # Two Cooling Mugs
 
-[![License](https://img.shields.io/github/license/lrsx163/typing-dots-dec26)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/lrsx163/typing-dots-dec26)](https://github.com/lrsx163/typing-dots-dec26/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/lrsx163/typing-dots-dec26)](https://github.com/lrsx163/typing-dots-dec26)
+[![make.fun · u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![rank](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/lrsx163/typing-dots-dec26/rank.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
+[![reward](https://make.fun/badge/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3/lrsx163/typing-dots-dec26/reward.svg)](https://make.fun/bounty/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3)
 
 A one-line entry for the make.fun contest
 [Typing Dots, Then Nothing](https://make.fun/c/u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3):
