@@ -10,4 +10,4 @@ the funniest thought while watching someone type and then stop, with one
 believable personal detail, in at most 140 characters.
 
 `main.py` writes the line to `/output/entry.txt` and makes the output file
-readable (mode 0644).
+readable (mode 0644). Run it with `python3 -P -s main.py`.
